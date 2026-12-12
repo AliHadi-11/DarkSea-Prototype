@@ -1,0 +1,24 @@
+name: Playtest feedback or bug
+description: Report a gameplay, audio, accessibility, or setup problem.
+title: "[Playtest] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Where did you play?
+      description: Include browser and OS, or Unity version if using the editor.
+      placeholder: e.g. WebGL, Firefox on Windows 11
+    validations:
+      required: true
+  - type: input
+    id: scene
+    attributes:
+      label: Scene or level
+      placeholder: e.g. Main menu or Level 1
+  - type: textarea
+    id: observation
+    attributes:
+      label: What happened?
+      description: Include steps and what you expected. For accessibility reports, name the control or cue if you can. Avoid posting personal information or credentials.
+    validations:
+      required: true
