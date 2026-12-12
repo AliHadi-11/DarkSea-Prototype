@@ -8,34 +8,36 @@
 [![Unity](https://img.shields.io/badge/Unity-6000.4.6f1-black?style=for-the-badge&logo=unity)](https://unity.com/)
 [![Platform](https://img.shields.io/badge/Platform-WebGL%20%7C%20Windows-blue?style=for-the-badge)](https://darksea-fyp.itch.io/dark-sea)
 [![Language](https://img.shields.io/badge/Language-C%23-purple?style=for-the-badge&logo=csharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![License](https://img.shields.io/badge/License-Academic-green?style=for-the-badge)](#)
-[![UOL](https://img.shields.io/badge/University-UOL%20FYP%202026-red?style=for-the-badge)](#)
+[![UOL](https://img.shields.io/badge/University-UOL%20FYP%202026-red?style=for-the-badge)](#about-the-project)
 
-**A psychological horror survival game designed for both sighted and visually impaired players.**  
+**An audio-first underwater survival horror prototype. Use sonar to find your way, manage oxygen, and listen for enemies that mimic voices.**  
 *Navigate the darkness. Trust only sound.*
 
-[🎮 Play Now on itch.io](https://darksea-fyp.itch.io/dark-sea) · [📖 Documentation](#) · [🐛 Report Bug](https://github.com/AliHadi-11/DarkSea-Prototype/issues)
+[Play the desktop demo](https://darksea-fyp.itch.io/dark-sea) · [Unity setup](#how-to-run-locally) · [Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/AliHadi-11/DarkSea-Prototype/issues/new/choose)
+
+**Playing for the first time?** Use a desktop browser and keyboard. Headphones are helpful for directional audio.
 
 </div>
 
 ---
 
-## 📌 Table of Contents
+## Table of Contents
 
-- [About the Project](#-about-the-project)
-- [Problem Statement](#-problem-statement)
-- [Features](#-features)
-- [Gameplay](#-gameplay)
-- [Controls](#-controls)
-- [Level Design](#-level-design)
-- [Tech Stack](#-tech-stack)
-- [Project Structure](#-project-structure)
-- [How to Run Locally](#-how-to-run-locally)
+- [About the Project](#about-the-project)
+- [Problem Statement](#problem-statement)
+- [Features](#features)
+- [Gameplay](#gameplay)
+- [Controls](#controls)
+- [Level Design](#level-design)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [How to Run Locally](#how-to-run-locally)
+- [Contribute](#contribute)
 ---
 
-## 🎯 About the Project
+## About the Project
 
-**Dark Sea** is a 3D first-person survival horror game set in a deep underwater environment. Unlike traditional horror games that rely on visual scares, Dark Sea uses **3D spatial audio**, **sonar-based navigation**, and **AI-driven enemies** to create an immersive experience that is equally accessible to both sighted and visually impaired players.
+**Dark Sea** is a 3D first-person survival horror game set in a deep underwater environment. Unlike traditional horror games that rely on visual scares, Dark Sea uses **3D spatial audio**, **sonar-based navigation**, and **AI-driven enemies** to explore how sound can help sighted, blind, and low-vision players navigate. Accessibility feedback on this prototype is welcome.
 
 The game was developed as a **Final Year Project** at the **University of Lahore** (BSCS 2022–2026).
 
@@ -43,11 +45,11 @@ The game was developed as a **Final Year Project** at the **University of Lahore
 
 ---
 
-## ❗ Problem Statement
+## Problem Statement
 
-Most horror games depend on dark visuals and jump scares, creating a barrier for the **285 million visually impaired people** worldwide (WHO data). There is a significant lack of desktop-grade survival horror games that are accessible without sight.
+Visual-only cues can make horror games harder to navigate without sight. Dark Sea explores sound-first ways to communicate direction, danger, and resources.
 
-**Dark Sea bridges this gap** by replacing visual feedback with:
+**The prototype explores:**
 - 🔊 3D Spatial Audio (directional sound)
 - 📡 Sonar Echolocation System
 - 🎮 Haptic Feedback (vibration alerts)
@@ -55,7 +57,7 @@ Most horror games depend on dark visuals and jump scares, creating a barrier for
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -63,7 +65,7 @@ Most horror games depend on dark visuals and jump scares, creating a barrier for
 | 🧠 **Mimic AI** | Level 3 enemies copy human voices to lure and confuse players |
 | 🫧 **Oxygen System** | Real-time oxygen depletion — find tanks or suffocate |
 | 🗺️ **Minimap HUD** | Circular radar showing player position and enemy blips |
-| 👁️ **Accessible Design** | Fully playable without sight using audio cues only |
+| 👁️ **Accessible Design** | Audio-first navigation; playtest feedback is welcome |
 | 🎚️ **Difficulty System** | Easy / Normal / Hard — adjusts oxygen drain and enemy speed |
 | 🏆 **Score System** | Points based on oxygen remaining, time, and tanks collected |
 | 🔐 **Auth System** | Register & Login with local profile save |
@@ -71,7 +73,7 @@ Most horror games depend on dark visuals and jump scares, creating a barrier for
 
 ---
 
-## 🎮 Gameplay
+## Gameplay
 
 The player is a deep-sea diver stranded in a pitch-black underwater maze. Without visual aids, survival depends entirely on **sound and spatial awareness**.
 
@@ -88,7 +90,7 @@ Start → Register/Login → Main Menu → Level 1 → Level 2 → Level 3 → V
 
 ---
 
-## 🕹️ Controls
+## Controls
 
 | Key | Action |
 |---|---|
@@ -101,7 +103,7 @@ Start → Register/Login → Main Menu → Level 1 → Level 2 → Level 3 → V
 
 ---
 
-## 🗺️ Level Design
+## Level Design
 
 ### Level 1 — The Crash 🔴
 > *Difficulty: Normal*
@@ -126,7 +128,7 @@ Start → Register/Login → Main Menu → Level 1 → Level 2 → Level 3 → V
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -141,7 +143,7 @@ Start → Register/Login → Main Menu → Level 1 → Level 2 → Level 3 → V
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 DarkSea_Prototype/
@@ -170,11 +172,11 @@ DarkSea_Prototype/
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 ### Option 1 — Play in Browser (Recommended)
 👉 **[https://darksea-fyp.itch.io/dark-sea](https://darksea-fyp.itch.io/dark-sea)**  
-No installation needed. Click "Run game" and play instantly.
+No installation needed. Use a desktop browser and keyboard, then click **Run game**.
 
 ### Option 2 — Run in Unity Editor
 ```bash
@@ -191,7 +193,11 @@ git clone https://github.com/AliHadi-11/DarkSea-Prototype.git
 
 ---
 
-## 📄 License
+## Contribute
+
+Start with the [Level 1 sonar and oxygen playtest](https://github.com/AliHadi-11/DarkSea-Prototype/issues/1) or read [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports and concrete accessibility observations are welcome. If you enjoyed the prototype, a GitHub star helps others discover it.
+
+## License
 
 This project was developed as an academic Final Year Project at the University of Lahore. All rights reserved © 2026.
 
